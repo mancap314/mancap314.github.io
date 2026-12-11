@@ -1,15 +1,18 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title> {{ page.title }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/styles.css">
-    <link rel="shortcut icon" type="image/png" href="favicon.png">
-    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script type="text/javascript" src="assets/js/switch.js"></script>
+    <script type="text/javascript" src="/assets/js/switch.js"></script>
     <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
     {% seo %}
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=UA-135039700-1"></script>
@@ -22,13 +25,17 @@
   </head>
   <body>
     {% include navigation.html %}
-    <div class="main-content">
-      <h1>{{ page.title }}</h1>
-      {% include article-header.html %}
-      {{ content }}
-      <hr>
-      {% include disqus-comments.html %}
-    </div>
+    <main class="main-content">
+      <article class="post-container">
+        <h1>{{ page.title }}</h1>
+        {% include article-header.html %}
+        <div class="post-content">
+          {{ content }}
+        </div>
+        <hr>
+        {% include disqus-comments.html %}
+      </article>
+    </main>
+    <script src="/assets/js/codebutton.js"></script>
   </body>
-  <script src="/assets/js/codebutton.js"></script>
 </html>

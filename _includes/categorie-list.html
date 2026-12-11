@@ -1,18 +1,21 @@
-<div class="category-menu">
-  <div class="hamburger" onclick="switchMenu(this)">
-    <div class="bar1"></div>
-    <div class="bar2"></div>
-    <div class="bar3"></div>
-  </div>
+<aside class="category-menu">
+  <button type="button" class="hamburger" onclick="switchMenu(this)">
+    <span class="hamburger-bars">
+      <span class="bar1"></span>
+      <span class="bar2"></span>
+      <span class="bar3"></span>
+    </span>
+    <span>Categories</span>
+  </button>
   <div class="categories">
     <h2>Categories</h2>
     {% assign categories_list = site.categories %}
       {% for category in categories_list %}
-        <a href="/{{ category[0] | downcase | url_escape | strip | replace: ' ', '-' | strip_html }}/">{{ category[0] | replace: '-', ' ' | camelcase }} ({{ category[1].size }})</a>    
+        <a href="/{{ category[0] | downcase | url_escape | strip | replace: ' ', '-' | strip_html }}/">
+          <span>{{ category[0] | replace: '-', ' ' | camelcase }}</span>
+          <span class="cat-count">{{ category[1].size }}</span>
+        </a>
       {% endfor %}
     {% assign categories_list = nil %}
   </div>
-  <div class="spacer-side">
-    &nbsp;
-  </div>
-</div>
+</aside>

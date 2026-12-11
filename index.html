@@ -1,22 +1,14 @@
 ---
 layout: default
-title: Last news...
+title: Latest articles
 ---
-
-<!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>{{ page.title }}</title>
-  </head>
-  <body>
-    <div class="main">
-      <h1>{{ "Last news..." | downcase }}</h1>
-      {% for post in site.posts %}
-        {% include article-summary.html %}
-      {% endfor %}
-    </div>
-    {% include categorie-list.html %}
-  </body>
-</html>
-
+<div class="blog-layout">
+  <div class="main">
+    <h1 class="page-heading">Latest articles</h1>
+    <p class="page-subtitle">Experiments and notes on machine learning, systems programming in C, simulations, and math.</p>
+    {% for post in site.posts %}
+      {% include article-summary.html %}
+    {% endfor %}
+  </div>
+  {% include categorie-list.html %}
+</div>

@@ -1,15 +1,18 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title> The Fastest Way to Compute the Fibonacci Sequence</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Fastest Way to Compute the Fibonacci Sequence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/styles.css">
-    <link rel="shortcut icon" type="image/png" href="favicon.png">
-    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script type="text/javascript" src="assets/js/switch.js"></script>
+    <script type="text/javascript" src="/assets/js/switch.js"></script>
     <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
     <!-- Begin Jekyll SEO tag v2.8.0 -->
 <title>The Fastest Way to Compute the Fibonacci Sequence | Data science and other stuffs</title>
 <meta name="generator" content="Jekyll v3.10.0" />
@@ -18,15 +21,15 @@
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="What is the Fibonacci sequence? It’s easy to define: the first element is 1, the second is 2, and the following elements are the sum of the two previous ones: the 3rd element is 3 (2 +1), the 4th is 5 (3+2), the 5th is 8 (5+3) etc." />
 <meta property="og:description" content="What is the Fibonacci sequence? It’s easy to define: the first element is 1, the second is 2, and the following elements are the sum of the two previous ones: the 3rd element is 3 (2 +1), the 4th is 5 (3+2), the 5th is 8 (5+3) etc." />
-<link rel="canonical" href="http://localhost:4000/fastest-fibonacci.html" />
-<meta property="og:url" content="http://localhost:4000/fastest-fibonacci.html" />
+<link rel="canonical" href="https://mancap314.github.io/fastest-fibonacci.html" />
+<meta property="og:url" content="https://mancap314.github.io/fastest-fibonacci.html" />
 <meta property="og:site_name" content="Data science and other stuffs" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2020-08-10T00:00:00+02:00" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="The Fastest Way to Compute the Fibonacci Sequence" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Manuel Capel"},"dateModified":"2020-08-10T00:00:00+02:00","datePublished":"2020-08-10T00:00:00+02:00","description":"What is the Fibonacci sequence? It’s easy to define: the first element is 1, the second is 2, and the following elements are the sum of the two previous ones: the 3rd element is 3 (2 +1), the 4th is 5 (3+2), the 5th is 8 (5+3) etc.","headline":"The Fastest Way to Compute the Fibonacci Sequence","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/fastest-fibonacci.html"},"url":"http://localhost:4000/fastest-fibonacci.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Manuel Capel"},"dateModified":"2020-08-10T00:00:00+02:00","datePublished":"2020-08-10T00:00:00+02:00","description":"What is the Fibonacci sequence? It’s easy to define: the first element is 1, the second is 2, and the following elements are the sum of the two previous ones: the 3rd element is 3 (2 +1), the 4th is 5 (3+2), the 5th is 8 (5+3) etc.","headline":"The Fastest Way to Compute the Fibonacci Sequence","mainEntityOfPage":{"@type":"WebPage","@id":"https://mancap314.github.io/fastest-fibonacci.html"},"url":"https://mancap314.github.io/fastest-fibonacci.html"}</script>
 <!-- End Jekyll SEO tag -->
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -40,22 +43,25 @@
   </head>
   <body>
     <nav class="navigation">
-  <div>
-    <em>Personal nerdy stuffs</em>
-    
-      <a href="/" >Home</a>
-    
-      <a href="/about.html" >About</a>
-    
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <span class="nav-brand-prompt">&gt;_</span>
+      <span>Personal nerdy stuffs</span>
+    </a>
+    <div class="nav-links">
+      
+        <a href="/" >Home</a>
+      
+        <a href="/about.html" >About</a>
+      
+    </div>
   </div>
 </nav>
-<div class="spacer-top">
-  &nbsp;
-</div>
 
-    <div class="main-content">
-      <h1>The Fastest Way to Compute the Fibonacci Sequence</h1>
-      
+    <main class="main-content">
+      <article class="post-container">
+        <h1>The Fastest Way to Compute the Fibonacci Sequence</h1>
+        
 <div class="post-desc horizontal-list">
   <ul>
     <li>10 Aug 2020</li>
@@ -64,7 +70,8 @@
   </ul>
 </div>
 
-      <p>What is the <a href="https://en.wikipedia.org/wiki/Fibonacci_number">Fibonacci sequence</a>? It’s easy to define: the first element is 1, the second is 2, and the following elements are the sum of the two previous ones: the 3rd element is 3 (2 +1), the 4th is 5 (3+2), the 5th is 8 (5+3) etc.</p>
+        <div class="post-content">
+          <p>What is the <a href="https://en.wikipedia.org/wiki/Fibonacci_number">Fibonacci sequence</a>? It’s easy to define: the first element is 1, the second is 2, and the following elements are the sum of the two previous ones: the 3rd element is 3 (2 +1), the 4th is 5 (3+2), the 5th is 8 (5+3) etc.</p>
 
 <p>Tonight on the Python <a href="https://discord.com/">Discord</a> channel, a user came up with a challenge: find a faster Python implementation to compute the elements of the Fibonacci sequence than this one:</p>
 
@@ -458,13 +465,14 @@ performance fibonacci_fd<span class="o">()</span> <span class="o">(</span>fast d
 
 <p>This time, our algorithm is about 30% faster than <em>fast doubling</em> which was considered so far the fastest Fibonacci algorithm.</p>
 
-      <hr>
-      
+        </div>
+        <hr>
+        
   <div id="disqus_thread"></div>
   <script>
     var disqus_config = function () {
-      this.page.url = 'http://localhost:4000/fastest-fibonacci.html';
-      this.page.identifier = 'http://localhost:4000/fastest-fibonacci.html';
+      this.page.url = 'https://mancap314.github.io/fastest-fibonacci.html';
+      this.page.identifier = 'https://mancap314.github.io/fastest-fibonacci.html';
     };
     (function() {
       var d = document, s = d.createElement('script');
@@ -476,7 +484,8 @@ performance fibonacci_fd<span class="o">()</span> <span class="o">(</span>fast d
   <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
 
 
-    </div>
+      </article>
+    </main>
+    <script src="/assets/js/codebutton.js"></script>
   </body>
-  <script src="/assets/js/codebutton.js"></script>
 </html>

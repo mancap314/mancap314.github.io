@@ -1,15 +1,18 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title> Extended Game of Life</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Extended Game of Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/styles.css">
-    <link rel="shortcut icon" type="image/png" href="favicon.png">
-    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script type="text/javascript" src="assets/js/switch.js"></script>
+    <script type="text/javascript" src="/assets/js/switch.js"></script>
     <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
     <!-- Begin Jekyll SEO tag v2.8.0 -->
 <title>Extended Game of Life | Data science and other stuffs</title>
 <meta name="generator" content="Jekyll v3.10.0" />
@@ -18,15 +21,15 @@
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="Invented by Conway in 1970, the game of life is a quite fascinating application of cellular automata with deep implications in computer science and mathematics. Let’s just see here how to make a pretty flexible multi-valued and multi-dimensional implementation of them leveraging numpy." />
 <meta property="og:description" content="Invented by Conway in 1970, the game of life is a quite fascinating application of cellular automata with deep implications in computer science and mathematics. Let’s just see here how to make a pretty flexible multi-valued and multi-dimensional implementation of them leveraging numpy." />
-<link rel="canonical" href="http://localhost:4000/extended-game-of-life.html" />
-<meta property="og:url" content="http://localhost:4000/extended-game-of-life.html" />
+<link rel="canonical" href="https://mancap314.github.io/extended-game-of-life.html" />
+<meta property="og:url" content="https://mancap314.github.io/extended-game-of-life.html" />
 <meta property="og:site_name" content="Data science and other stuffs" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2020-11-22T00:00:00+01:00" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="Extended Game of Life" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Manuel Capel"},"dateModified":"2020-11-22T00:00:00+01:00","datePublished":"2020-11-22T00:00:00+01:00","description":"Invented by Conway in 1970, the game of life is a quite fascinating application of cellular automata with deep implications in computer science and mathematics. Let’s just see here how to make a pretty flexible multi-valued and multi-dimensional implementation of them leveraging numpy.","headline":"Extended Game of Life","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/extended-game-of-life.html"},"url":"http://localhost:4000/extended-game-of-life.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Manuel Capel"},"dateModified":"2020-11-22T00:00:00+01:00","datePublished":"2020-11-22T00:00:00+01:00","description":"Invented by Conway in 1970, the game of life is a quite fascinating application of cellular automata with deep implications in computer science and mathematics. Let’s just see here how to make a pretty flexible multi-valued and multi-dimensional implementation of them leveraging numpy.","headline":"Extended Game of Life","mainEntityOfPage":{"@type":"WebPage","@id":"https://mancap314.github.io/extended-game-of-life.html"},"url":"https://mancap314.github.io/extended-game-of-life.html"}</script>
 <!-- End Jekyll SEO tag -->
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -40,22 +43,25 @@
   </head>
   <body>
     <nav class="navigation">
-  <div>
-    <em>Personal nerdy stuffs</em>
-    
-      <a href="/" >Home</a>
-    
-      <a href="/about.html" >About</a>
-    
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <span class="nav-brand-prompt">&gt;_</span>
+      <span>Personal nerdy stuffs</span>
+    </a>
+    <div class="nav-links">
+      
+        <a href="/" >Home</a>
+      
+        <a href="/about.html" >About</a>
+      
+    </div>
   </div>
 </nav>
-<div class="spacer-top">
-  &nbsp;
-</div>
 
-    <div class="main-content">
-      <h1>Extended Game of Life</h1>
-      
+    <main class="main-content">
+      <article class="post-container">
+        <h1>Extended Game of Life</h1>
+        
 <div class="post-desc horizontal-list">
   <ul>
     <li>22 Nov 2020</li>
@@ -64,7 +70,8 @@
   </ul>
 </div>
 
-      <p>Invented by <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">Conway</a> in 1970, the <a href="https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life">game of life</a> is a quite fascinating application of <a href="https://en.wikipedia.org/wiki/Cellular_automaton">cellular automata</a> with deep implications in computer science and mathematics. Let’s just see here how to make a pretty flexible multi-valued and multi-dimensional implementation of them leveraging <a href="https://numpy.org/">numpy</a>.</p>
+        <div class="post-content">
+          <p>Invented by <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">Conway</a> in 1970, the <a href="https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life">game of life</a> is a quite fascinating application of <a href="https://en.wikipedia.org/wiki/Cellular_automaton">cellular automata</a> with deep implications in computer science and mathematics. Let’s just see here how to make a pretty flexible multi-valued and multi-dimensional implementation of them leveraging <a href="https://numpy.org/">numpy</a>.</p>
 
 <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><table class="rouge-table"><tbody><tr><td class="rouge-gutter gl"><pre class="lineno">1
 2
@@ -571,13 +578,14 @@
 
 <p>Thank you for reading and have fun!</p>
 
-      <hr>
-      
+        </div>
+        <hr>
+        
   <div id="disqus_thread"></div>
   <script>
     var disqus_config = function () {
-      this.page.url = 'http://localhost:4000/extended-game-of-life.html';
-      this.page.identifier = 'http://localhost:4000/extended-game-of-life.html';
+      this.page.url = 'https://mancap314.github.io/extended-game-of-life.html';
+      this.page.identifier = 'https://mancap314.github.io/extended-game-of-life.html';
     };
     (function() {
       var d = document, s = d.createElement('script');
@@ -589,7 +597,8 @@
   <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
 
 
-    </div>
+      </article>
+    </main>
+    <script src="/assets/js/codebutton.js"></script>
   </body>
-  <script src="/assets/js/codebutton.js"></script>
 </html>

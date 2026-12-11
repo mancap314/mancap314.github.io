@@ -1,15 +1,18 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title> What is a computer virus ?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>What is a computer virus ?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/styles.css">
-    <link rel="shortcut icon" type="image/png" href="favicon.png">
-    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script type="text/javascript" src="assets/js/switch.js"></script>
+    <script type="text/javascript" src="/assets/js/switch.js"></script>
     <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML"></script>
     <!-- Begin Jekyll SEO tag v2.8.0 -->
 <title>What is a computer virus ? | Data science and other stuffs</title>
 <meta name="generator" content="Jekyll v3.10.0" />
@@ -18,15 +21,15 @@
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="There seems to be a bit confusion about what is a computer virus, so here an article clarifying it hopefully. A computer virus is not necessarily a malware, and there are many other types of malwares than viruses. This is better summarized with a small schema:" />
 <meta property="og:description" content="There seems to be a bit confusion about what is a computer virus, so here an article clarifying it hopefully. A computer virus is not necessarily a malware, and there are many other types of malwares than viruses. This is better summarized with a small schema:" />
-<link rel="canonical" href="http://localhost:4000/what-is-a-computer-virus.html" />
-<meta property="og:url" content="http://localhost:4000/what-is-a-computer-virus.html" />
+<link rel="canonical" href="https://mancap314.github.io/what-is-a-computer-virus.html" />
+<meta property="og:url" content="https://mancap314.github.io/what-is-a-computer-virus.html" />
 <meta property="og:site_name" content="Data science and other stuffs" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2019-03-15T00:00:00+01:00" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="What is a computer virus ?" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Manuel Capel"},"dateModified":"2019-03-15T00:00:00+01:00","datePublished":"2019-03-15T00:00:00+01:00","description":"There seems to be a bit confusion about what is a computer virus, so here an article clarifying it hopefully. A computer virus is not necessarily a malware, and there are many other types of malwares than viruses. This is better summarized with a small schema:","headline":"What is a computer virus ?","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/what-is-a-computer-virus.html"},"url":"http://localhost:4000/what-is-a-computer-virus.html"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Manuel Capel"},"dateModified":"2019-03-15T00:00:00+01:00","datePublished":"2019-03-15T00:00:00+01:00","description":"There seems to be a bit confusion about what is a computer virus, so here an article clarifying it hopefully. A computer virus is not necessarily a malware, and there are many other types of malwares than viruses. This is better summarized with a small schema:","headline":"What is a computer virus ?","mainEntityOfPage":{"@type":"WebPage","@id":"https://mancap314.github.io/what-is-a-computer-virus.html"},"url":"https://mancap314.github.io/what-is-a-computer-virus.html"}</script>
 <!-- End Jekyll SEO tag -->
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -40,22 +43,25 @@
   </head>
   <body>
     <nav class="navigation">
-  <div>
-    <em>Personal nerdy stuffs</em>
-    
-      <a href="/" >Home</a>
-    
-      <a href="/about.html" >About</a>
-    
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <span class="nav-brand-prompt">&gt;_</span>
+      <span>Personal nerdy stuffs</span>
+    </a>
+    <div class="nav-links">
+      
+        <a href="/" >Home</a>
+      
+        <a href="/about.html" >About</a>
+      
+    </div>
   </div>
 </nav>
-<div class="spacer-top">
-  &nbsp;
-</div>
 
-    <div class="main-content">
-      <h1>What is a computer virus ?</h1>
-      
+    <main class="main-content">
+      <article class="post-container">
+        <h1>What is a computer virus ?</h1>
+        
 <div class="post-desc horizontal-list">
   <ul>
     <li>15 Mar 2019</li>
@@ -64,7 +70,8 @@
   </ul>
 </div>
 
-      <p>There seems to be a bit confusion about what is a computer virus, so here an article clarifying it hopefully. A <em>computer virus</em> is not necessarily a <em>malware</em>, and there are many other types of malwares than viruses. This is better summarized with a small schema:</p>
+        <div class="post-content">
+          <p>There seems to be a bit confusion about what is a computer virus, so here an article clarifying it hopefully. A <em>computer virus</em> is not necessarily a <em>malware</em>, and there are many other types of malwares than viruses. This is better summarized with a small schema:</p>
 
 <p><img src="assets/virus-malware.png" alt="Malware vs. Virus" /></p>
 
@@ -161,13 +168,14 @@ and\space \exists t'' \space such\space that:\space \\
 <h2 id="conclusion">Conclusion</h2>
 <p>This article is a purely formal definition of what is (and by contrast what is not) a virus. It bases in a large part on the book <em>Computer Viruses: from theory to applications</em> by <a href="https://sites.google.com/site/ericfiliol/">Éric Filiol</a> which I warmly recommend. I hope it demystified a bit the notion of <em>computer virus</em> and made you curious. I will probably come later with more practical articles about viruses, but at least we know now what we are talking about.</p>
 
-      <hr>
-      
+        </div>
+        <hr>
+        
   <div id="disqus_thread"></div>
   <script>
     var disqus_config = function () {
-      this.page.url = 'http://localhost:4000/what-is-a-computer-virus.html';
-      this.page.identifier = 'http://localhost:4000/what-is-a-computer-virus.html';
+      this.page.url = 'https://mancap314.github.io/what-is-a-computer-virus.html';
+      this.page.identifier = 'https://mancap314.github.io/what-is-a-computer-virus.html';
     };
     (function() {
       var d = document, s = d.createElement('script');
@@ -179,7 +187,8 @@ and\space \exists t'' \space such\space that:\space \\
   <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
 
 
-    </div>
+      </article>
+    </main>
+    <script src="/assets/js/codebutton.js"></script>
   </body>
-  <script src="/assets/js/codebutton.js"></script>
 </html>

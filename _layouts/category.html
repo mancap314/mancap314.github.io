@@ -1,9 +1,15 @@
 ---
 layout: default
 ---
-<h1>Articles about {{ page.title }}</h1>
-<em>{{ page.description }}</em>
-
-{% for post in site.categories[page.category] %}
-  {% include article-summary.html %}
-{% endfor %}
+<div class="blog-layout">
+  <div class="main">
+    <h1 class="page-heading">{{ page.title }}</h1>
+    {% if page.description %}
+      <p class="page-subtitle">{{ page.description }}</p>
+    {% endif %}
+    {% for post in site.categories[page.category] %}
+      {% include article-summary.html %}
+    {% endfor %}
+  </div>
+  {% include categorie-list.html %}
+</div>

@@ -1,15 +1,18 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8">
-    <title> About</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/assets/css/styles.css">
-    <link rel="shortcut icon" type="image/png" href="favicon.png">
-    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="shortcut icon" type="image/png" href="/favicon.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <script type="text/javascript" src="assets/js/switch.js"></script>
+    <script type="text/javascript" src="/assets/js/switch.js"></script>
     <script type="text/javascript" async
-  src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-MML-AM_CHTML"></script>
     <!-- Begin Jekyll SEO tag v2.8.0 -->
 <title>About | Data science and other stuffs</title>
 <meta name="generator" content="Jekyll v3.10.0" />
@@ -17,14 +20,14 @@
 <meta property="og:locale" content="en_US" />
 <meta name="description" content="Blog about data science, computer virology, served with a bit of mathematics and miscellaneous topics" />
 <meta property="og:description" content="Blog about data science, computer virology, served with a bit of mathematics and miscellaneous topics" />
-<link rel="canonical" href="http://localhost:4000/about.html" />
-<meta property="og:url" content="http://localhost:4000/about.html" />
+<link rel="canonical" href="https://mancap314.github.io/about.html" />
+<meta property="og:url" content="https://mancap314.github.io/about.html" />
 <meta property="og:site_name" content="Data science and other stuffs" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta property="twitter:title" content="About" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"Blog about data science, computer virology, served with a bit of mathematics and miscellaneous topics","headline":"About","url":"http://localhost:4000/about.html"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"Blog about data science, computer virology, served with a bit of mathematics and miscellaneous topics","headline":"About","url":"https://mancap314.github.io/about.html"}</script>
 <!-- End Jekyll SEO tag -->
 
     <!-- Global site tag (gtag.js) - Google Analytics -->
@@ -38,32 +41,102 @@
   </head>
   <body>
     <nav class="navigation">
-  <div>
-    <em>Personal nerdy stuffs</em>
-    
-      <a href="/" >Home</a>
-    
-      <a href="/about.html"  class="current" >About</a>
-    
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <span class="nav-brand-prompt">&gt;_</span>
+      <span>Personal nerdy stuffs</span>
+    </a>
+    <div class="nav-links">
+      
+        <a href="/" >Home</a>
+      
+        <a href="/about.html"  class="current" >About</a>
+      
+    </div>
   </div>
 </nav>
-<div class="spacer-top">
-  &nbsp;
-</div>
 
-    <div class="main-content">
-      <div class="horizontal-list">
-    <p><img src="assets/moi.jpg" alt="me" style="max-width:250px" /></p>
-    <p>Manuel Capel, data scientist. 
-<a href="assets/cv.pdf" download>CV</a></p>
-</div>
-<h1>A bit about this blog and me...</h1>
-<p>Hello, welcome to my blog, thanks for visiting! I am Manuel Capel, working as a data scientist in the Zurich financial center.
-<p>This blog keeps track of experiments, readings etc. I found interesting, especially in topics regarding machine/deep learning. Among them, Natural Language Processing (NLP) and Reinforcement Learning (RL) are my favorits I must confess, but others are also interesting. I have been working myself around data since several years by now, as research assistent, data integration specialist and data scientist. If I can help you, just <a href="/contact.html">tell me</a>.</p>
-<p>Since a while I am also interested in computer viruses. It's a quite fascinating topics. Not to destroy anything, don't worry, besides hopefully the fantasies around them. There is no reason that only evil guys and some specialists study them.</p>
-<p>Otherwise in my free time I like to play ping-pong and chess, both are (almost?) addictions, meet friends, from time to time read and travel...</p>
-<p>Feel free to contact me at manuel.capel82[at]gmail.com.</p>
-
+    <main class="main-content">
+      <div class="about-container">
+  <div class="about-header">
+    <img src="assets/moi.jpg" alt="Manuel Capel" />
+    <div class="about-intro">
+      <h1>Manuel Capel</h1>
+      <p class="about-tagline">Statistics engineer: machine learning, time series, and systems in C</p>
+      <div class="about-links">
+        <a class="primary-link" href="assets/cv.pdf" download>CV (PDF)</a>
+        <a href="https://github.com/mancap314" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/manuel-capel-9a9b40134" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
     </div>
+  </div>
+
+  <div class="about-section">
+    <h2>About me</h2>
+    <p>
+      Hello and welcome to my blog! I am Manuel Capel, a statistics engineer based in Winterthur, Switzerland.
+      I currently work in a bank and teach Machine Learning and Data Science.
+    </p>
+    <p>
+      Over the past twenty years, I have worked across national statistics institutes, applied research,
+      media, consulting, a cybersecurity startup, and finance, building everything from embedded C on
+      microcontrollers to production machine learning systems.
+    </p>
+  </div>
+
+  <div class="about-section">
+    <h2>What you'll find here</h2>
+    <p>
+      This blog is a notebook of experiments, deep dives, and side projects. Most articles fall into a few
+      recurring themes:
+    </p>
+    <ul class="about-topics">
+      <li>
+        <strong>C &amp; systems programming</strong>
+        Low-level craft and from-scratch builds, from a
+        <a href="/biold-minimal-webserver-in-c.html">minimal web server in C</a> and
+        <a href="/xmacros.html">XMacros</a> to fast bit-level game solvers
+        (<a href="/hasenspiel.html">Hasenspiel</a>,
+        <a href="/des-chiffres-et-des-lettres.html">Des Chiffres et des Lettres</a>)
+        and <a href="/what-is-a-computer-virus.html">computer viruses</a>.
+      </li>
+      <li>
+        <strong>Machine learning &amp; deep learning</strong>
+        Fundamentals and hands-on experiments, including
+        <a href="/gradient-descent-principles.html">gradient descent</a>,
+        <a href="/cyclical-learning-rates-with-tensorflow-implementation.html">cyclical learning rates</a>,
+        <a href="/hashing-with-nn-weights.html">hashing with neural network weights</a>,
+        and cloud ML workflows (<a href="/documentai-ocr.html">Document AI OCR</a>,
+        <a href="/create-complete-gcloud-instance-for-ml.html">Google Cloud</a>).
+      </li>
+      <li>
+        <strong>Simulations, math &amp; finance</strong>
+        Agent-based modeling
+        (<a href="/cast-covid-predictions.html">CAST Covid-19 simulation</a>),
+        <a href="/extended-game-of-life.html">extended Game of Life</a>,
+        <a href="/fastest-fibonacci.html">fast Fibonacci algorithms</a>, and
+        <a href="/smart-order-routing.html">Smart Order Routing</a>.
+      </li>
+      <li>
+        <strong>Practical developer notes</strong>
+        Everyday tools and recipes for
+        <a href="/create-a-python-library.html">Python packaging</a> and
+        <a href="/some-bash-tricks.html">Bash</a>.
+      </li>
+    </ul>
+  </div>
+
+  <div class="about-section">
+    <h2>Outside of work</h2>
+    <p>
+      In my free time, I enjoy table tennis, chess, reading, and travelling.
+    </p>
+    <p>
+      Feel free to get in touch at <strong>manuel.capel82[at]gmail.com</strong>.
+    </p>
+  </div>
+</div>
+
+    </main>
   </body>
 </html>

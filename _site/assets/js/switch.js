@@ -1,10 +1,8 @@
-/* Toggle between showing and hiding the navigation menu links when the user clicks on the hamburger menu / bar icon */
-function switchMenu(x) {
-  x.classList.toggle("change");
-  var x = document.getElementsByClassName("categories")[0];
-  if (x.style.display === "block") {
-    x.style.display = "none";
-  } else {
-    x.style.display = "block";
+/* Toggle categories menu on mobile screens */
+function switchMenu(btn) {
+  btn.classList.toggle("change");
+  var cats = document.querySelector(".category-menu .categories");
+  if (cats) {
+    cats.classList.toggle("open");
   }
-} 
+}
