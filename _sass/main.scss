@@ -248,9 +248,7 @@ tr:nth-child(even) td {
   font-size: 1.9rem;
   margin-top: 0;
   margin-bottom: 0.4rem;
-  background: linear-gradient(135deg, #f8fafc 30%, #94a3b8 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--text-strong);
 }
 
 .page-subtitle {
