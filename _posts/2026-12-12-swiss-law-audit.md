@@ -2,7 +2,7 @@
 layout: post
 comments: true
 author: Manuel Capel
-title: Checking All Swiss Federal and Cantonal Law with Lean
+title: Verifying All Swiss Federal and Cantonal Law with Lean
 date: 2026-12-12
 categories: [programming, formal verification]
 ---
