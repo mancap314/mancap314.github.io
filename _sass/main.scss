@@ -29,6 +29,8 @@
 html {
   scroll-behavior: smooth;
   background-color: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -452,15 +454,22 @@ pre.highlight {
   margin: 1.4rem 0;
   overflow-x: auto;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 .highlight pre {
   margin: 0;
   padding: 1rem 1.15rem;
   background: transparent !important;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   line-height: 1.6;
   overflow-x: auto;
+}
+
+.highlight .rouge-table pre {
+  padding: 0;
+  overflow: visible;
 }
 
 .highlight table,
@@ -468,6 +477,11 @@ pre.highlight {
   margin: 0;
   border: none;
   width: auto;
+  font-size: 0.88rem;
+}
+
+.highlight code {
+  font-size: inherit;
 }
 
 .highlight table td,
@@ -738,6 +752,23 @@ pre.highlight {
     display: block;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+  }
+
+  .highlight pre,
+  .highlight code,
+  .rouge-table {
+    font-size: 0.75rem;
+    line-height: 1.5;
+  }
+
+  .highlight > pre {
+    padding: 0.75rem 0.85rem;
+  }
+
+  .lineno {
+    font-size: 0.72rem;
+    padding: 0 0.55rem 0 0.1rem;
+    margin-right: 0.5rem;
   }
 
   .highlight button.copy {
