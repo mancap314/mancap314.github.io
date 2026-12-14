@@ -3,7 +3,7 @@ layout: post
 comments: true
 author: Manuel Capel
 title: "Swiss Law in Lean 4 (Part 2): Cleaning Up False Positives, Auditing All 10 Largest Cities, and Executable Statutory Models"
-date: 2026-12-15
+date: 2026-12-14
 categories: [programming, formal verification]
 image: /assets/swiss-law-audit-part2.jpg
 ---

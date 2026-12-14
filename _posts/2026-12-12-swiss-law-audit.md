@@ -9,7 +9,7 @@ categories: [programming, formal verification]
 
 Last Thursday, I put a small side project online: an automated formal consistency check of Swiss federal and cantonal legislation, verified in [Lean 4](https://lean-lang.org/).
 
-> **Update (December 15, 2026):** Thanks to sharp community feedback on Reddit, LinkedIn, and Hacker News, I removed 125 cantonal abrogation-schedule false positives (bringing audited precision to **91.5%** across **568** Lean 4 proofs), expanded the audit to **all 10 of Switzerland's largest cities**, and added **4 executable Lean 4 statutory engines** plus constitutional reasoning. Read the full follow-up in [Part 2](/swiss-law-audit-part-2.html).
+> **Update (December 14, 2026):** Thanks to sharp community feedback on Reddit, LinkedIn, and Hacker News, I removed 125 cantonal abrogation-schedule false positives (bringing audited precision to **91.5%** across **568** Lean 4 proofs), expanded the audit to **all 10 of Switzerland's largest cities**, and added **4 executable Lean 4 statutory engines** plus constitutional reasoning. Read the full follow-up in [Part 2](/swiss-law-audit-part-2.html).
 
 You can explore the interactive results here:
 
