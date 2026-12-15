@@ -5,12 +5,12 @@ title: About
 
 <div class="about-container">
   <div class="about-header">
-    <img src="assets/moi.jpg" alt="Manuel Capel" />
+    <img src="/assets/moi.jpg" alt="Manuel Capel" />
     <div class="about-intro">
       <h1>Manuel Capel</h1>
-      <p class="about-tagline">Statistics engineer: machine learning, time series, and systems in C</p>
+      <p class="about-tagline">Statistics &amp; systems engineer — Machine Learning, Applied AI &amp; Systems in C</p>
       <div class="about-links">
-        <a class="primary-link" href="assets/cv.pdf" download>CV (PDF)</a>
+        <a class="primary-link" href="/assets/cv.pdf" download>CV (PDF)</a>
         <a href="https://github.com/mancap314" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/manuel-capel-9a9b40134" target="_blank" rel="noopener">LinkedIn</a>
       </div>
@@ -18,67 +18,59 @@ title: About
   </div>
 
   <div class="about-section">
-    <h2>About me</h2>
     <p>
-      Hello and welcome to my blog! I am Manuel Capel, a statistics engineer based in Winterthur, Switzerland.
-      I currently work in a bank and teach Machine Learning and Data Science.
+      I'm <strong>Manuel Capel</strong>, a statistics and systems engineer based near Zurich, Switzerland.
     </p>
     <p>
-      Over the past twenty years, I have worked across national statistics institutes, applied research,
-      media, consulting, a cybersecurity startup, and finance, building everything from embedded C on
-      microcontrollers to production machine learning systems.
+      I currently work as a Data Scientist at the <strong>Swiss National Bank</strong>, where I build databases,
+      monitoring models, and stress-testing pipelines for the Swiss financial system, and I lecture on
+      <strong>reinforcement learning and time-series ML</strong> in the CAS ML in Finance &amp; Insurance program
+      at <strong>ETH Zurich</strong>. Previously, I co-founded <strong>Parcoor</strong>, an embedded cybersecurity
+      startup where we built real-time anomaly detection, lightweight antivirus, and microcontroller
+      intrusion-detection software in C, and led Big Data Analytics projects for financial institutions at
+      <strong>Swissquant</strong>.
+    </p>
+    <p>
+      This blog is a notebook of experiments, builds, and readings that caught my attention—mostly around
+      <strong>reinforcement learning</strong>, <strong>defensive security</strong>, <strong>low-level C</strong>,
+      and <strong>statistical modeling</strong>. I have a soft spot for understanding things from the metal up,
+      evaluating models against honest baselines, and studying how systems (and computer viruses) actually work
+      under the hood—strictly defensively, of course.
     </p>
   </div>
 
   <div class="about-section">
-    <h2>What you'll find here</h2>
-    <p>
-      This blog is a notebook of experiments, deep dives, and side projects. Most articles fall into a few
-      recurring themes:
-    </p>
+    <h2>Recent code on <a href="https://github.com/mancap314" target="_blank" rel="noopener">GitHub</a></h2>
     <ul class="about-topics">
       <li>
-        <strong>C &amp; systems programming</strong>
-        Low-level craft and from-scratch builds, from a
-        <a href="{{ site.baseurl }}/biold-minimal-webserver-in-c.html">minimal web server in C</a> and
-        <a href="{{ site.baseurl }}/xmacros.html">XMacros</a> to fast bit-level game solvers
-        (<a href="{{ site.baseurl }}/hasenspiel.html">Hasenspiel</a>,
-        <a href="{{ site.baseurl }}/des-chiffres-et-des-lettres.html">Des Chiffres et des Lettres</a>)
-        and <a href="{{ site.baseurl }}/what-is-a-computer-virus.html">computer viruses</a>.
+        <strong><a href="https://github.com/mancap314/kvops" target="_blank" rel="noopener">kvops</a></strong>
+        A deterministic C11 + WebAssembly GPU incident-response simulator and MCP server for benchmarking autonomous LLM agents.
       </li>
       <li>
-        <strong>Machine learning &amp; deep learning</strong>
-        Fundamentals and hands-on experiments, including
-        <a href="{{ site.baseurl }}/gradient-descent-principles.html">gradient descent</a>,
-        <a href="{{ site.baseurl }}/cyclical-learning-rates-with-tensorflow-implementation.html">cyclical learning rates</a>,
-        <a href="{{ site.baseurl }}/hashing-with-nn-weights.html">hashing with neural network weights</a>,
-        and cloud ML workflows (<a href="{{ site.baseurl }}/documentai-ocr.html">Document AI OCR</a>,
-        <a href="{{ site.baseurl }}/create-complete-gcloud-instance-for-ml.html">Google Cloud</a>).
+        <strong><a href="https://github.com/mancap314/cerveur" target="_blank" rel="noopener">cerveur</a></strong>
+        A fuzz-hardened, multi-core HTTP/1.1 server in C.
       </li>
       <li>
-        <strong>Simulations, math &amp; finance</strong>
-        Agent-based modeling
-        (<a href="{{ site.baseurl }}/cast-covid-predictions.html">CAST Covid-19 simulation</a>),
-        <a href="{{ site.baseurl }}/extended-game-of-life.html">extended Game of Life</a>,
-        <a href="{{ site.baseurl }}/fastest-fibonacci.html">fast Fibonacci algorithms</a>, and
-        <a href="{{ site.baseurl }}/smart-order-routing.html">Smart Order Routing</a>.
+        <strong><a href="https://github.com/mancap314/calfon" target="_blank" rel="noopener">calfon</a></strong>
+        Interactive C11 ML notebooks (<code>crunch</code>, <code>crater</code>, <code>cyplot</code>).
       </li>
       <li>
-        <strong>Practical developer notes</strong>
-        Everyday tools and recipes for
-        <a href="{{ site.baseurl }}/create-a-python-library.html">Python packaging</a> and
-        <a href="{{ site.baseurl }}/some-bash-tricks.html">Bash</a>.
+        <strong><a href="https://github.com/mancap314/swiss-law-audit" target="_blank" rel="noopener">swiss-law-audit</a></strong>
+        Static analysis and Lean 4 formal verification of Swiss federal and cantonal legislation.
       </li>
     </ul>
   </div>
 
   <div class="about-section">
-    <h2>Outside of work</h2>
     <p>
-      In my free time, I enjoy table tennis, chess, reading, and travelling.
+      Outside of work and code, I spend a probably unhealthy amount of time playing table tennis and chess,
+      seeing friends, reading, and traveling.
     </p>
-    <p>
-      Feel free to get in touch at <strong>manuel.capel82[at]gmail.com</strong>.
-    </p>
+    <ul>
+      <li><strong>CV:</strong> <a href="/assets/cv.pdf" download>Download PDF</a></li>
+      <li><strong>GitHub:</strong> <a href="https://github.com/mancap314" target="_blank" rel="noopener">github.com/mancap314</a></li>
+      <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/manuel-capel-9a9b40134" target="_blank" rel="noopener">linkedin.com/in/manuel-capel-9a9b40134</a></li>
+      <li><strong>Email:</strong> manuel.capel82 [at] gmail.com</li>
+    </ul>
   </div>
 </div>
