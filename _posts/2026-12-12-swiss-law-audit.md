@@ -21,7 +21,7 @@ What started as a syntactic and cross-reference audit quickly grew over the foll
 
 In total, the pipeline analyzed **846,244 legislative articles** across **17,342 federal acts** (from Fedlex) and **15,995 active cantonal acts** across all **26 Swiss cantons**, surfacing **666 verified inconsistencies**, each backed by a pure-kernel Lean 4 theorem.
 
-![Swiss Law Audit — findings across the 26 Swiss cantons](/assets/swiss-law-audit-cantons.jpg){: style="max-width: 50%;"}
+![Swiss Law Audit — findings across the 26 Swiss cantons](/assets/swiss-law-audit-cantons.png){: style="max-width: 50%;"}
 
 ---
 
